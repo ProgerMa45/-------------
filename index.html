@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Castaway</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header container">
+      <a class="logo" href="#">Castaway</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="#">Home</a>
+        <a href="#episodes">Episodes</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div class="hero__image-wrap">
+          <img
+            src="images/Frame.svg"
+            alt="Podcast host in studio"
+          />
+        </div>
+
+        <div class="hero__content">
+          <h1>
+            Take your<br />podcast to the<br />next
+            <span class="hero__accent">level</span>
+          </h1>
+          <div class="listen">
+            <p>Listen on</p>
+            <ul>
+              <li class="icon icon--spotify" aria-label="Spotify"><img src="images/IMAGE (4).svg"></li>
+              <li class="icon icon--pocket" aria-label="Pocket Casts"><img src="images/IMAGE (5).svg"></li>
+              <li class="icon icon--sound" aria-label="SoundCloud"><img src="images/Image3.svg"></li>
+              <li class="icon icon--apple" aria-label="Apple Podcasts"><img src="images/IMAGE (6).svg"></li>
+              <li class="icon icon--over" aria-label="Overcast"><img src="images/IMAGE.svg"></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="episodes container" id="episodes">
+        <header class="section-head">
+          <h2>Latest episodes</h2>
+          <a class="btn" href="#">View all episodes</a>
+        </header>
+
+        <article class="episode-card">
+          <img
+            src="images/Frame.png"
+            alt="Audio mixer"
+          />
+          <div class="episode-card__content">
+            <span class="tag">Gear</span>
+            <p class="episode-no">Episode 3</p>
+            <h3>Should you get outboard audio gear?</h3>
+            <p>
+              Is hardware really worth it when it comes to podcasting? The answer
+              is...it depends. Here&apos;s our reasons on why you might want to
+              consider picking something up.
+            </p>
+            <a class="btn" href="#">View Episode Details</a>
+          </div>
+        </article>
+
+        <article class="episode-card">
+          <img
+            src="images/Frame (1).png"
+            alt="Microphone close-up"
+          />
+          <div class="episode-card__content">
+            <span class="tag">Tips &amp; Tricks</span>
+            <p class="episode-no">Episode 2</p>
+            <h3>Mic tricks to take you to the next level</h3>
+            <p>
+              Stop rolling with those default settings on your mic. These small
+              tweaks will take you from sounding good to great.
+            </p>
+            <a class="btn" href="#">View Episode Details</a>
+          </div>
+        </article>
+
+        <article class="episode-card">
+          <img
+            src="images/Frame (2).png"
+            alt="Podcast guest speaking"
+          />
+          <div class="episode-card__content">
+            <span class="tag">Gear</span>
+            <p class="episode-no">Episode 1</p>
+            <h3>The best microphone under $200</h3>
+            <p>
+              With so many microphones on the market, how are you supposed to know
+              what&apos;s the best? Take a look at our top picks.
+            </p>
+            <a class="btn" href="#">View Episode Details</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="host container" id="about">
+        <div class="host__content">
+          <a class="host__arrow" href="#" aria-label="Meet your host">&rarr;</a>
+          <p class="subtitle">Meet your host</p>
+          <h2>Jacob Paulaner</h2>
+          <p>
+            Jacob has a background in audio engineering, and has been podcasting
+            since the early days.
+          </p>
+          <p>
+            He&apos;s here to help you level up your game by sharing everything
+            he&apos;s learned along the way.
+          </p>
+        </div>
+        <div class="host__image-wrap">
+          <img
+            src="images/Frame (3).png"
+            alt="Host smiling at podcast microphone"
+          />
+        </div>
+      </section>
+
+      <section class="subscribe container">
+        <div class="subscribe__intro">
+            <span class="subscribe__spark" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+            <p class="subtitle">Email Newsletter</p>
+            <h2>Subscribe for updates</h2>
+          </div>          
+        <form class="subscribe__form" action="#" method="post">
+          <label class="sr-only" for="name">Name</label>
+          <input id="name" type="text" name="name" placeholder="Name" />
+          <label class="sr-only" for="email">Email</label>
+          <input id="email" type="email" name="email" placeholder="Email" />
+          <button class="btn" type="submit">Submit</button>
+        </form>
+      </section>
+
+      <section class="reviews container">
+        <article class="review-card">
+          <p class="stars">★★★★★</p>
+          <h3>I can’t recommend this podcast enough</h3>
+          <p class="author">Betty Lacey</p>
+        </article>
+
+        <article class="review-card">
+          <p class="stars">★★★★★</p>
+          <h3>Jacob is the best in the business</h3>
+          <p class="author">Adam Driver</p>
+        </article>
+
+        <article class="review-card">
+          <p class="stars">★★★★★</p>
+          <h3>A wealth of audio knowledge</h3>
+          <p class="author">Marcus Brown</p>
+        </article>
+
+        <article class="review-card">
+          <p class="stars">★★★★★</p>
+          <h3>Every episode is a gem!</h3>
+          <p class="author">Jessica Knowl</p>
+        </article>
+
+        <article class="review-card">
+          <p class="stars">★★★★★</p>
+          <h3>Whoa whoa, let me take some notes!</h3>
+          <p class="author">Scott Adams</p>
+        </article>
+
+        <article class="review-card">
+          <p class="stars">★★★★★</p>
+          <h3>I’ve upped my game considerably since I started listening</h3>
+          <p class="author">Steven Blast</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer container" id="contact">
+      <div>
+        <a class="logo" href="#">Castaway</a>
+        <ul class="socials">
+          <li><a href="#" aria-label="Instagram"><img src="images/IMAGE (1).png"></a></li>
+          <li><a href="#" aria-label="Twitter"><img src="images/IMAGE (4).png"></a></li>
+          <li><a href="#" aria-label="Facebook"><img src="images/IMAGE (3).png"></a></li>
+        </ul>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Episodes</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+
+      <ul class="footer-links">
+        <li><a href="#">Style Guide</a></li>
+        <li><a href="#">Instructions</a></li>
+        <li><a href="#">Changelog</a></li>
+        <li><a href="#">Credit</a></li>
+        <li><a href="#">Powered by Webflow</a></li>
+        <li><a href="#">Licenses</a></li>
+      </ul>
+
+      <ul class="footer-platforms">
+        <li class="icon icon--spotify" aria-label="Spotify"><img src="images/IMAGE (4).svg"></li>
+        <li class="icon icon--pocket" aria-label="Pocket Casts"><img src="images/IMAGE (5).svg"></li>
+        <li class="icon icon--sound" aria-label="SoundCloud"><img src="images/Image3.svg"></li>
+        <li class="icon icon--apple" aria-label="Apple Podcasts"><img src="images/IMAGE (6).svg"></li>
+        <li class="icon icon--over" aria-label="Overcast"><img src="images/IMAGE.svg"></li>
+      </ul>
+    </footer>
+  </body>
+</html>
